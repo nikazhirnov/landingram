@@ -1,0 +1,88 @@
+═══════════════════════════════════════════════════════════════
+  ЧТО НУЖНО ЗАГРУЗИТЬ В GITHUB
+═══════════════════════════════════════════════════════════════
+
+📁 ВАША ПАПКА: c:\Users\User\Documents\Landing-project
+
+✅ ЗАГРУЗИТЬ ВСЕ ЭТИ ФАЙЛЫ И ПАПКИ:
+
+📄 Файлы в корне папки:
+   ✅ standalone.html          ← САМЫЙ ВАЖНЫЙ! Весь сайт здесь
+   ✅ package.json
+   ✅ railway.json
+   ✅ Procfile
+   ✅ nixpacks.toml
+   ✅ .gitignore
+   ✅ .railwayignore
+   ✅ tailwind.config.js
+   ✅ vite.config.js
+   ✅ postcss.config.js
+   ✅ index.html
+   ✅ server.js
+   ✅ server-simple.js
+   ✅ start-server.bat
+   ✅ start-server.sh
+
+📁 Папки:
+   ✅ src/                     ← Вся папка целиком
+      ├── App.jsx
+      ├── main.jsx
+      ├── index.css
+      ├── components/
+      └── pages/
+
+📄 Документация (можно, но не обязательно):
+   ✅ README.md
+   ✅ RAILWAY-DEPLOY.md
+   ✅ GITHUB-UPLOAD.md
+   ✅ QUICK-START.md
+   ✅ README-SERVER.md
+   ✅ LIVE-SERVER.md
+
+❌ НЕ ЗАГРУЖАТЬ (если есть):
+   ❌ node_modules/           ← Создастся автоматически
+   ❌ .env файлы
+   ❌ Логи (*.log)
+   ❌ Временные файлы
+
+═══════════════════════════════════════════════════════════════
+  КАК ЗАГРУЗИТЬ - 3 ПРОСТЫХ СПОСОБА
+═══════════════════════════════════════════════════════════════
+
+СПОСОБ 1: GitHub Desktop (САМЫЙ ПРОСТОЙ!)
+───────────────────────────────────────────
+1. Скачайте: https://desktop.github.com/
+2. Установите и войдите
+3. File → Add Local Repository
+4. Выберите папку: c:\Users\User\Documents\Landing-project
+5. Нажмите "Publish repository"
+6. Готово!
+
+СПОСОБ 2: Через веб-интерфейс GitHub
+──────────────────────────────────────
+1. Создайте репозиторий на github.com
+2. Нажмите "uploading an existing file"
+3. Перетащите ВСЮ папку Landing-project
+4. Нажмите "Commit changes"
+5. Готово!
+
+СПОСОБ 3: Через терминал (для продвинутых)
+───────────────────────────────────────────
+Откройте терминал в папке проекта и выполните:
+
+git init
+git add .
+git commit -m "Initial commit"
+git branch -M main
+git remote add origin https://github.com/ВАШ-USERNAME/название-репо.git
+git push -u origin main
+
+═══════════════════════════════════════════════════════════════
+  ГЛАВНОЕ!
+═══════════════════════════════════════════════════════════════
+
+✅ Файл standalone.html ОБЯЗАТЕЛЬНО должен быть в репозитории!
+✅ Это главный файл - весь сайт находится в нем
+✅ Railway будет искать этот файл для запуска
+
+После загрузки на GitHub → переходите к Railway деплою
